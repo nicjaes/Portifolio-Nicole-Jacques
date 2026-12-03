@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre | Nicole Jacques</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="cabecalho">
+        <div class="container barra-navegacao">
+            <a class="logo" href="index.html">Nicole<span> Jacques</span></a>
+            <nav class="menu" aria-label="Navegação principal">
+                <a href="index.html" data-pt="Home" data-en="Home">Home</a>
+                <a class="ativo" aria-current="page" href="sobre.html" data-pt="Sobre" data-en="About">Sobre</a>
+                <a href="projetos.html" data-pt="Projetos" data-en="Projects">Projetos</a>
+            </nav>
+            <div class="controles">
+                <button id="botao-idioma" class="botao-icone" type="button" aria-label="Change language" title="Mudar idioma">EN</button>
+                <button id="botao-tema" class="botao-icone" type="button" aria-label="Ativar modo escuro" title="Mudar tema">☾</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="pagina-sobre">
+        <section class="container sobre-introducao" aria-labelledby="titulo-sobre">
+            <div class="sobre-conteudo">
+                <div class="foto-sobre">
+                    <img src="Foto Nicole J sobre.jpeg" alt="Foto de Nicole Jacques">
+                </div>
+                <div class="sobre-texto">
+                    <p class="etiqueta" data-pt="PRAZER EM TE CONHECER" data-en="NICE TO MEET YOU">PRAZER EM TE CONHECER</p>
+                    <h1 id="titulo-sobre"><span data-pt="Olá! Eu sou" data-en="Hi! I’m">Olá! Eu sou</span> <span class="destaque-rosa">Nicole Jacques</span></h1>
+                    <p data-pt="Minha relação com a tecnologia começou muito antes de aprender a programar. Desde criança, sempre gostei de explorar o universo digital, seja desenhando, descobrindo novos jogos ou simplesmente passando horas no computador. Durante o período escolar, desenvolvi também um grande interesse pelas ciências exatas, e foi essa combinação, junto à minha curiosidade, que me aproximou da Ciência da Computação." data-en="My connection with technology began long before I learned to code. Growing up, I loved exploring the digital world, whether through drawing, discovering new games, or simply spending hours on my computer. During my school years, I also developed a strong interest in mathematics and science. These interests, combined with my curiosity, eventually led me to Computer Science.">Minha relação com a tecnologia começou muito antes de aprender a programar. Desde criança, sempre gostei de explorar o universo digital, seja desenhando, descobrindo novos jogos ou simplesmente passando horas no computador. Durante o período escolar, desenvolvi também um grande interesse pelas ciências exatas, e foi essa combinação, junto à minha curiosidade, que me aproximou da Ciência da Computação.</p>
+                    <p data-pt="Atualmente, curso Ciência da Computação na CESAR School, onde venho explorando diferentes possibilidades dentro da tecnologia, com um interesse especial pelas áreas de ciência de dados, inteligência artificial e desenvolvimento de software. O que mais me encanta nessa área é a oportunidade de aprender constantemente, entender como as coisas funcionam e acompanhar a evolução de uma ideia até vê-la funcionando na prática." data-en="I&#x27;m currently studying Computer Science at CESAR School, where I&#x27;m exploring different areas of technology, with a particular interest in data science, artificial intelligence, and software development. What I enjoy most about this field is the opportunity to keep learning, understand how things work, and watch an idea evolve into something that actually works.">Atualmente, curso Ciência da Computação na CESAR School, onde venho explorando diferentes possibilidades dentro da tecnologia, com um interesse especial pelas áreas de ciência de dados, inteligência artificial e desenvolvimento de software. O que mais me encanta nessa área é a oportunidade de aprender constantemente, entender como as coisas funcionam e acompanhar a evolução de uma ideia até vê-la funcionando na prática.</p>
+                    <p data-pt="Além dos conhecimentos técnicos, valorizo muito a troca de experiências, o trabalho em equipe e as conexões que construo ao longo da minha formação. Busco desenvolver minhas habilidades por meio de projetos, cursos e novos desafios, enquanto descubro meus interesses e construo minha identidade profissional na tecnologia." data-en="Beyond technical knowledge, I value sharing experiences, teamwork, and the connections I build throughout my education. I aim to develop my skills through projects, courses, and new challenges while discovering my interests and shaping my professional identity in technology.">Além dos conhecimentos técnicos, valorizo muito a troca de experiências, o trabalho em equipe e as conexões que construo ao longo da minha formação. Busco desenvolver minhas habilidades por meio de projetos, cursos e novos desafios, enquanto descubro meus interesses e construo minha identidade profissional na tecnologia.</p>
+                    <div class="grupo-botoes">
+                        <a class="botao botao-borda" href="projetos.html" data-pt="Meus projetos ↗" data-en="My projects ↗">Meus projetos ↗</a>
+                        <a class="botao botao-borda" href="https://github.com/nicjaes" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="secao-fundo sobre-competencias" aria-labelledby="titulo-hard">
+            <div class="container">
+                <div class="cabecalho-secao">
+                    <p class="etiqueta" data-pt="MINHAS TECNOLOGIAS" data-en="MY TECH STACK">MINHAS TECNOLOGIAS</p>
+                    <h2 id="titulo-hard" data-pt="Hard skills" data-en="Hard skills">Hard skills</h2>
+                    <p data-pt="Tecnologias e conhecimentos que venho desenvolvendo na prática." data-en="Technologies and skills I’m developing through hands-on practice.">Tecnologias e conhecimentos que venho desenvolvendo na prática.</p>
+                </div>
+                <div class="grade-tecnica">
+                    <article class="cartao cartao-tecnico">
+                        <div class="icone-tecnico" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-2-15-4 18"/></svg>
+                        </div>
+                        <h3 data-pt="Linguagens" data-en="Languages">Linguagens</h3>
+                        <div class="lista-tecnologias">
+                            <span data-pt="Python básico" data-en="Basic Python">Python básico</span> <span>JavaScript</span>
+                            <span data-pt="Lógica de programação" data-en="Programming logic">Lógica de programação</span>
+                        </div>
+                    </article>
+                    <article class="cartao cartao-tecnico">
+                        <div class="icone-tecnico" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01m0 6-3 3 3 3m4-6 3 3-3 3"/></svg>
+                        </div>
+                        <h3 data-pt="Desenvolvimento web" data-en="Web development">Desenvolvimento web</h3>
+                        <div class="lista-tecnologias">
+                            <span>HTML</span> <span>CSS</span>
+                        </div>
+                    </article>
+                    <article class="cartao cartao-tecnico">
+                        <div class="icone-tecnico" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v7c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12v7c0 1.7 3.6 3 8 3s8-1.3 8-3v-7"/></svg>
+                        </div>
+                        <h3 data-pt="Dados" data-en="Data">Dados</h3>
+                        <div class="lista-tecnologias">
+                            <span data-pt="Fundamentos de dados" data-en="Data fundamentals">Fundamentos de dados</span>
+                            <span data-pt="Pandas · em estudo" data-en="Pandas · currently learning">Pandas · em estudo</span>
+                        </div>
+                    </article>
+                    <article class="cartao cartao-tecnico">
+                        <div class="icone-tecnico" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 3v3m6-3v3m-6 12v3m6-3v3M3 9h3m-3 6h3m12-6h3m-3 6h3"/></svg>
+                        </div>
+                        <h3 data-pt="Ferramentas" data-en="Tools">Ferramentas</h3>
+                        <div class="lista-tecnologias">
+                            <span>GitHub</span> <span>VS Code</span> <span>Arduino</span> <span>Tinkercad</span>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="sobre-soft" aria-labelledby="titulo-soft">
+                    <h2 id="titulo-soft" data-pt="Soft skills" data-en="Soft skills">Soft skills</h2>
+                    <div class="lista-soft">
+                        <span data-pt="Organização" data-en="Organization">Organização</span> <span data-pt="Comunicação" data-en="Communication">Comunicação</span> <span data-pt="Pensamento crítico" data-en="Critical thinking">Pensamento crítico</span> <span data-pt="Adaptabilidade" data-en="Adaptability">Adaptabilidade</span> <span data-pt="Proatividade" data-en="Proactivity">Proatividade</span> <span data-pt="Criatividade" data-en="Creativity">Criatividade</span> <span data-pt="Empatia" data-en="Empathy">Empatia</span> <span data-pt="Escuta ativa" data-en="Active listening">Escuta ativa</span> <span data-pt="Responsabilidade" data-en="Responsibility">Responsabilidade</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container sobre-experiencias" aria-label="Experiências e interesses">
+            <article class="cartao sobre-resumo">
+                <svg class="icone-habilidade" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 10 10-5 10 5-10 5-10-5Zm4 2v5c4 3 8 3 12 0v-5m4-2v6"/></svg>
+                <p class="etiqueta" data-pt="ATUAÇÃO ACADÊMICA" data-en="ACADEMIC INVOLVEMENT">ATUAÇÃO ACADÊMICA</p>
+                <h2 data-pt="Representante de turma" data-en="Class representative">Representante de turma</h2>
+                <span class="sobre-contexto" data-pt="CESAR School · 1º período" data-en="CESAR School · First semester">CESAR School · 1º período</span>
+                <p data-pt="Atuo como ponte entre estudantes e professores, auxiliando na comunicação, no esclarecimento de dúvidas e nas demandas coletivas da turma." data-en="I act as a link between students and professors, helping with communication, clarifying questions, and addressing shared concerns.">Atuo como ponte entre estudantes e professores, auxiliando na comunicação, no esclarecimento de dúvidas e nas demandas coletivas da turma.</p>
+            </article>
+            <article class="cartao sobre-resumo">
+                <svg class="icone-habilidade" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 8.6c0 4.1-8.8 9.4-8.8 9.4S3.2 12.7 3.2 8.6a4.6 4.6 0 0 1 8.8-1.8 4.6 4.6 0 0 1 8.8 1.8Z"/></svg>
+                <p class="etiqueta" data-pt="ALÉM DO CÓDIGO" data-en="BEYOND CODE">ALÉM DO CÓDIGO</p>
+                <h2 data-pt="Quando não estou programando..." data-en="When I&#x27;m not coding...">Quando não estou programando...</h2>
+                <p data-pt="Provavelmente estou praticando ballet, explorando algum jogo indie ou passando horas conversando com meus amigos. Gosto de boas companhias, novas experiências e momentos que me permitem sair um pouco da rotina." data-en="You&#x27;ll probably find me practicing ballet, exploring an indie game, or spending hours chatting with friends. I enjoy good company, new experiences, and taking a little break from my daily routine.">Provavelmente estou praticando ballet, explorando algum jogo indie ou passando horas conversando com meus amigos. Gosto de boas companhias, novas experiências e momentos que me permitem sair um pouco da rotina.</p>
+            </article>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="container rodape-conteudo">
+            <span>© 2026 Nicole Jacques</span>
+            <span data-pt="Feito com HTML, CSS e JavaScript " data-en="Made with HTML, CSS and JavaScript ">Feito com HTML, CSS e JavaScript </span>
+        </div>
+    </footer>
+</body>
+</html>
